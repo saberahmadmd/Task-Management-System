@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from 'react'
+import "./App.css";
+import TodoApp from "./components/TodoApp/TodoApp";
+import Sidebar from "./components/Sidebar/Sidebar";
+import TopBar from "./components/TopBar/TopBar";
 
 function App() {
+  const [activeItem, setActiveItem] = useState('tasks');
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-container">
+      <Sidebar activeItem={activeItem} setActiveItem={setActiveItem} />
+      <div className="main-content">
+        <TopBar />
+        <div className="content-wrapper">
+          <TodoApp />
+        </div>
+      </div>
     </div>
   );
 }
 
-export default App;
+export default App

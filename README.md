@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# Task Management Dashboard (TODO Application)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a **Task Management Dashboard** built with **React.js**. The goal of this assignment was to replicate a **Figma design** as closely as possible while implementing task management functionalities, including adding tasks, moving them across different stages, and filtering.  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🔗 Figma Design Reference
+The UI is divided into **three stages/columns** representing task statuses:  
+- To Do  
+- In Progress  
+- Done  
+---
 
-### `npm start`
+## 🚀 Features Implemented
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Task Management
+- **Add Task**: Add tasks dynamically with a title and description.  
+- **Move Task**: Move tasks between columns/statuses.  
+- **Delete Task**: Remove tasks from any column.  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Filtering
+- Filter tasks based on **priority** or **search term**.  
 
-### `npm test`
+### State Management
+- **Context API** used to manage tasks globally.  
+- **Local Storage** ensures tasks persist even after refreshing the page.  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Responsive UI
+- Fully responsive layout compatible with desktop and mobile screens.  
+---
 
-### `npm run build`
+## 🛠 Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Frontend**: React.js (Functional Components + Hooks)  
+- **State Management**: Context API  
+- **Styling**: Plain CSS (Component-specific CSS files)  
+- **Storage**: Local Storage for state persistence  
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Project Structure
+src/
+│
+├── components/
+│   ├── TodoApp/
+│   │   ├── TodoApp.js
+│   │   └── TodoApp.css
+│   │
+│   ├── TaskColumn/
+│   │   ├── TaskColumn.js
+│   │   └── TaskColumn.css
+│   │
+│   ├── TaskCard/
+│   │   ├── TaskCard.js
+│   │   └── TaskCard.css
+│   │
+│   ├── AddTaskModal/
+│   │   ├── AddTaskModal.js
+│   │   └── AddTaskModal.css
+│   │
+│   ├── Sidebar/
+│   │   ├── Sidebar.js
+│   │   └── Sidebar.css
+│   │
+│   └── TopBar/
+│       ├── TopBar.js
+│       └── TopBar.css
+│
+├── context/
+│   └── TaskContext.js
+│
+├── App.js
+├── App.css
+└── index.js
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📌 Getting Started
 
-### `npm run eject`
+### Prerequisites
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Node.js (>= 18.x)
+- npm
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Clone the repository:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Install dependencies:
+npm install
+npm start
 
-## Learn More
+Open http://localhost:3000 in your browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🎨 Screenshots
+Dashboard Layout
+Add Task Modal
+Task Filtering
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+📌 How It Works
+Adding Tasks: Click the "+" button in any column to open the modal, enter a title and description, and save.
 
-### Code Splitting
+Moving Tasks: Use the move buttons on each task card to move it to another column.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Deleting Tasks: Click the delete button on a task card to remove it.
 
-### Analyzing the Bundle Size
+Filtering Tasks: Use the search input or select priority to filter tasks dynamically.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+All tasks are saved in Local Storage, so refreshing the page retains the state.
 
-### Making a Progressive Web App
+🌟 Future Enhancements
+Drag & Drop: Enable drag-and-drop functionality for a smoother UX.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Backend Integration: Persist tasks on a server or database instead of Local Storage.
 
-### Advanced Configuration
+User Authentication: Allow multiple users to manage their own tasks.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Theme Support: Add dark mode for improved UI experience.
 
-### Deployment
+🙋‍♂️ Author
+Md Saber Ahmad
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Email: saberahmadmd123@gmail.com
